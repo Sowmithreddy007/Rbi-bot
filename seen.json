@@ -1317,7 +1317,15 @@
     "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64100",
     "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64099",
     "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64098",
-    "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64097"
+    "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64097",
+    "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64115",
+    "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64114",
+    "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64113",
+    "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64112",
+    "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64111",
+    "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64110",
+    "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64109",
+    "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64108"
   ],
   "circular": [
     "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13462",
@@ -1558,7 +1566,9 @@
     "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13759",
     "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13770",
     "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13772",
-    "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13771"
+    "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13771",
+    "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13774",
+    "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13773"
   ],
   "notification": [],
   "whatsnew": []
